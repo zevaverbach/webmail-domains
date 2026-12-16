@@ -3067,7 +3067,6 @@ WEBMAIL_DOMAINS = [
     'pobox.sk',
     'pochta.ru',
     'poczta.fm',
-    'poetic.com',
     'polandmail.com',
     'polbox.com',
     'policeoffice.com',
